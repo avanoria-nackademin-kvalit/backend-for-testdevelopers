@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FullApi.Api/FullApi.Api.csproj" />
+  <Project Path="MinimalApi.Api/MinimalApi.Api.csproj" />
+</Solution>
