@@ -9,9 +9,9 @@ ClimateRelay skickar mätdata från en väderstation till ditt API. Du väljer e
 
    | Dator | Fil |
    |---|---|
-   | Windows med x64-processor | `ClimateRelay-win-x64.zip` |
-   | Mac med Apple-chip, exempelvis M1 eller M2 | `ClimateRelay-osx-arm64.zip` |
-   | Mac med Intel-processor | `ClimateRelay-osx-x64.zip` |
+   | Windows med x64-processor | `climate-relay-win-x64.zip` |
+   | Mac med Apple-chip, exempelvis M1 eller M2 | `climate-relay-osx-arm64.zip` |
+   | Mac med Intel-processor | `climate-relay-osx-x64.zip` |
 
    På Mac ser du vilken processor du har under **Apple-menyn → Om den här datorn**.
 
@@ -61,7 +61,7 @@ Terminalen visar felmeddelandet eller den HTTP-status som ditt API returnerade. 
 
 ## Kör från källkod
 
-För att ändra appen, packa upp `ClimateRelay-source.zip` och öppna `ClimateRelay.csproj` i Visual Studio eller Visual Studio Code, eller kör följande i projektmappen med .NET 11 SDK installerat:
+För att ändra appen, packa upp `climate-relay-source.zip` och öppna `ClimateRelay.csproj` i Visual Studio eller Visual Studio Code, eller kör följande i projektmappen med .NET 11 SDK installerat:
 
 ```bash
 dotnet run -- -type outside-temp -url "http://localhost:5000/api/measurements/outside/temperature"
