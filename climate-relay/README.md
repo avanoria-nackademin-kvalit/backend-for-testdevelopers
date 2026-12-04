@@ -1,6 +1,6 @@
 # ClimateRelay
 
-ClimateRelay skickar mätdata från en väderstation till ditt API. Du väljer ett mätvärde med `-type` och anger API:ts fullständiga endpoint med `-url`. Appen hämtar det senaste värdet från MQTT-brokern `relay.avanoria.se:1883` direkt vid start och därefter en gång per minut. Varje mätvärde skickas som ett HTTP-anrop med metoden `POST` och innehållstypen `application/json`.
+ClimateRelay skickar mätdata från en väderstation till ditt API. Du väljer ett mätvärde med `-type` och anger API:ts fullständiga endpoint med `-url`. Appen hämtar det senaste värdet från en MQTT-brokern direkt vid start och därefter en gång per minut. Varje mätvärde skickas som ett HTTP-anrop med metoden `POST` och innehållstypen `application/json`.
 
 ## Kom igång
 
@@ -61,7 +61,7 @@ Terminalen visar felmeddelandet eller den HTTP-status som ditt API returnerade. 
 
 ## Kör från källkod
 
-För att ändra appen, packa upp `ClimateRelay-source.zip` och öppna `ClimateRelay.csproj` i Visual Studio, eller kör följande i projektmappen med .NET 11 SDK installerat:
+För att ändra appen, packa upp `ClimateRelay-source.zip` och öppna `ClimateRelay.csproj` i Visual Studio eller Visual Studio Code, eller kör följande i projektmappen med .NET 11 SDK installerat:
 
 ```bash
 dotnet run -- -type outside-temp -url "http://localhost:5000/api/measurements/outside/temperature"
