@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+<style>
+    .card {
+        height: 170px;
+    }
+</style>
+
+</head>
+<body>
+
+    <main class="container min-vh-100 d-flex flex-column justify-content-center">
+        <div class="row row-cols-1 lg:row-cols-2 xl:row-cols-4 g-5">
+            <div class="col">
+                <div class="card shadow-lg h-100 text-center">
+                    <div class="card-body">
+                        <div id="outside-temperature" class="d-flex justify-content-center">
+                        </div>
+                        <h2 class="fs-sm">Utetemperatur</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-lg h-100 text-center">
+                    <div class="card-body">
+                        <div id="inside-temperature" class="d-flex justify-content-center">
+                        </div>
+                        <h2 class="fs-sm">Innetemperatur</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-lg h-100 text-center">
+                    <div class="card-body">
+                        <div id="inside-humidity" class="d-flex justify-content-center">
+                        </div>
+                        <h2 class="fs-sm">Luftfuktighet</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-lg h-100 text-center">
+                    <div class="card-body">
+                        <div id="inside-pressure" class="d-flex justify-content-center">
+                        </div>
+                        <h2 class="fs-sm">Lufttryck</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
