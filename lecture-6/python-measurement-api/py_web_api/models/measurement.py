@@ -8,7 +8,7 @@ class Measurement(BaseModel):
 
     device_id: str = Field(alias="deviceId")
     value: Decimal
-    unit: str
+    unit: str = Field(min_length=1)
     timestamp: AwareDatetime
 
     @field_serializer("value", when_used="json")
