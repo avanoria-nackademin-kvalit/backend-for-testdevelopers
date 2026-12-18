@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Measurements.Api/Measurements.Api.csproj" />
+  <Project Path="Measurements.ApiTests/Measurements.ApiTests.csproj" />
 </Solution>

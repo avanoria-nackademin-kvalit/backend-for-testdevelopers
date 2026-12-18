@@ -12,13 +12,13 @@ public static class TemperatureEndpoints
         group.MapPost("", async (Measurement measurement, MeasurementService service, CancellationToken ct) => 
         {
             var status = await service.AddTemperatureAsync(measurement, ct);
-            return status == 201 ? Results.Created() : Results.Problem();
+            return status == 201 ? Results.Created() : Results.BadRequest();
         });
 
         group.MapGet("", async (MeasurementService service, CancellationToken ct) => 
         {
-            var (status, measurements) = await service.GetTemperatureHistoryAsync(ct);
-            return status == 200 ? Results.Ok(measurements) : Results.NoContent();
+            var measurements = await service.GetTemperatureHistoryAsync(ct);
+            return Results.Ok(measurements);
         });
         
         group.MapGet("/latest", async (MeasurementService service, CancellationToken ct) => 
